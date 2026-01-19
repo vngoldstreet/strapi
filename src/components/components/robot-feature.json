@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_components_robot_features",
+  "info": {
+    "displayName": "Robot Feature"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "collectionType",
+  "collectionName": "fx-robot-products",
+  "info": {
+    "singularName": "fx-robot-product",
+    "pluralName": "fx-robot-products",
+    "displayName": "Fx Robot Product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "text",
+      "required": true
+    },
+    "shortDescription": {
+      "type": "text",
+      "required": true
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "content": {
+      "type": "blocks"
+    },
+    "strategyType": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "scalping",
+        "grid",
+        "trend",
+        "hybrid"
+      ]
+    },
+    "marketCondition": {
+      "type": "enumeration",
+      "enum": [
+        "sideways",
+        "trending",
+        "volatile",
+        "mixed"
+      ]
+    },
+    "features": {
+      "type": "component",
+      "component": "components.robot-feature",
+      "repeatable": true,
+      "required": true
+    },
+    "contact": {
+      "type": "string"
+    },
+    "detailButtonText": {
+      "type": "text",
+      "default": "Xem chi tiết",
+      "required": true
+    },
+    "detailPageSlug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "displayOrder": {
+      "type": "integer"
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "default": false
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

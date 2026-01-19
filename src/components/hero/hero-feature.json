@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_hero_hero_features",
+  "info": {
+    "displayName": "Hero Feature"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

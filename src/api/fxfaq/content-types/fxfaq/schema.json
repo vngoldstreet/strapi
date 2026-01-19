@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "fxfaqs",
+  "info": {
+    "singularName": "fxfaq",
+    "pluralName": "fxfaqs",
+    "displayName": "Fxfaq"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "question": {
+      "type": "text",
+      "required": true
+    },
+    "answer": {
+      "type": "blocks",
+      "required": true
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "general",
+        "profit",
+        "risk",
+        "setup",
+        "usage",
+        "account",
+        "platform"
+      ]
+    },
+    "isDefaultOpen": {
+      "type": "boolean",
+      "default": false
+    },
+    "displayOrder": {
+      "type": "integer"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "showOnHomepage": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

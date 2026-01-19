@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "fx-pricing-plans",
+  "info": {
+    "singularName": "fx-pricing-plan",
+    "pluralName": "fx-pricing-plans",
+    "displayName": "Fx Pricing Plan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    }
+  },
+  "attributes": {
+    "planName": {
+      "type": "text",
+      "required": true
+    },
+    "planTag": {
+      "type": "text"
+    },
+    "priceAmount": {
+      "type": "decimal",
+      "required": true
+    },
+    "priceCurrency": {
+      "type": "enumeration",
+      "default": "VND",
+      "enum": [
+        "VND",
+        "USD"
+      ]
+    },
+    "billingCycle": {
+      "type": "enumeration",
+      "default": "monthly",
+      "enum": [
+        "monthly",
+        "quarterly",
+        "yearly"
+      ]
+    },
+    "shortDescription": {
+      "type": "text",
+      "required": true
+    },
+    "features": {
+      "type": "component",
+      "component": "components.pricing-feature",
+      "repeatable": true,
+      "required": true
+    },
+    "maxAccounts": {
+      "type": "integer"
+    },
+    "isMostPopular": {
+      "type": "boolean",
+      "default": false
+    },
+    "ctaText": {
+      "type": "text",
+      "default": "Xem chi tiết",
+      "required": true
+    },
+    "ctaLink": {
+      "type": "text"
+    },
+    "displayOrder": {
+      "type": "integer"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

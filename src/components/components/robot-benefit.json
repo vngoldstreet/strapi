@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_components_robot_benefits",
+  "info": {
+    "displayName": "Robot Benefit"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "displayOrder": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

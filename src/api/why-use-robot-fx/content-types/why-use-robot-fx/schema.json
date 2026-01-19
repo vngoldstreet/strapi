@@ -1,0 +1,49 @@
+{
+  "kind": "singleType",
+  "collectionName": "why-use-robot-fxes",
+  "info": {
+    "singularName": "why-use-robot-fx",
+    "pluralName": "why-use-robot-fxes",
+    "displayName": "Why Use Robot Fx"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sectionTitle": {
+      "type": "text",
+      "required": true
+    },
+    "sectionTitleHighlight": {
+      "type": "text"
+    },
+    "sectionSubtitle": {
+      "type": "text",
+      "required": true
+    },
+    "benefits": {
+      "type": "component",
+      "component": "components.robot-benefit",
+      "repeatable": true,
+      "required": true
+    },
+    "backgroundStyle": {
+      "type": "enumeration",
+      "default": "dark",
+      "enum": [
+        "dark",
+        "light",
+        "gradient"
+      ]
+    },
+    "maxColumns": {
+      "type": "integer",
+      "default": 3
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
